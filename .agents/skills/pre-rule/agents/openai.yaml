@@ -1,4 +1,4 @@
 interface:
-  display_name: "Pre-Rule 项目规范"
-  short_description: "以易理解的文件组织科研数据、参数辨识与实验，控制文件数量"
-  default_prompt: "使用 $pre-rule 按人容易理解的用途和数据流组织 data/ 与 exp/，优先复用文件，只保留必要产物。"
+  display_name: "项目规范"
+  short_description: "项目开始前加载的 agent 准则，规范文件组织与可视化，保持项目清晰精简"
+  default_prompt: "在开始当前项目任务前使用 $pre-rule，先查看已有文件，规划入口、必要产物和执行顺序，再按需实施。一项完整用途优先用一个 notebook 实现，写清结果用法，绘图使用 JPG 大图，子图尽量保持在三列以内。"
